@@ -974,7 +974,94 @@ footer {
 }
 
 /* =================================================
-   14. RESPONSIF
+   14. Form
+   ================================================= */
+.field-error,
+.form-feedback {
+  margin: 0;
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.field-error {
+  min-height: 1.4rem;
+}
+
+[aria-invalid="true"] {
+  border-color: #b91c1c;
+  box-shadow: 0 0 0 3px rgb(185 28 28 / 15%);
+}
+
+.form-feedback.success {
+  color: #166534;
+}
+
+.preference-panel,
+.newsletter-section {
+  margin-block: var(--space-4);
+  padding: var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.preference-panel h2,
+.newsletter-section h2 {
+  margin-top: 0;
+  color: var(--color-primary-strong);
+}
+
+.preference-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+}
+
+.preference-status,
+.newsletter-feedback {
+  margin-block: var(--space-2);
+  font-weight: 700;
+}
+
+.preference-status.success,
+.newsletter-feedback.success {
+  color: #166534;
+}
+
+.preference-status.error,
+.newsletter-feedback.error {
+  color: #b91c1c;
+}
+
+.consent-field {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+}
+
+.consent-field input,
+.newsletter-field input {
+  flex-shrink: 0;
+  margin-top: 0.35rem;
+}
+
+.newsletter-section form {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.newsletter-section .field {
+  margin-bottom: var(--space-3);
+}
+
+/* =================================================
+   15. RESPONSIF
    ================================================= */
 @media (min-width: 42rem) {
   .page {
