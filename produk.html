@@ -54,6 +54,8 @@
   <div class="section-header">
     <h2 id="produk-dinamis-title">Produk Kopi Paten Kulo</h2>
     <p id="produk-ringkasan">Data produk akan dimuat melalui JavaScript.</p>
+    <p id="catalog-status" class="catalog-status" aria-live="polite">Produk belum dimuat.</p>
+    <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
   </div>
 
   <div class="filter-bar" aria-label="Filter kategori produk">
@@ -164,7 +166,8 @@
         &copy; 2026 Kopi Nusa. Data pada halaman ini bersifat dummy.
       </p>
     </footer>
-    <script src="js/app.js" defer></script>
+    <!-- <script src="js/app.js" defer></script> -->
     <script src="js/script.js"></script>
-  </body>
+    <script type="module" src="js/catalog-api.js"></script>
+  </body> 
 </html>

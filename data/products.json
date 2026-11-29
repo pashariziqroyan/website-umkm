@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kopi-black",
+    "name": "Kopi Black",
+    "category": "Kopi",
+    "price": 50000,
+    "stock": 1,
+    "featured": true,
+    "description": "Hitamnya sederhana, rasanya luar biasa!"
+  },
+  {
+    "id": "kopi-half-black",
+    "name": "Kopi Half Black",
+    "category": "Kopi",
+    "price": 150000,
+    "stock": 12,
+    "featured": false,
+    "description": "Pas rasanya, pas juga buat teman cerita."
+  },
+  {
+    "id": "kopi-not-black",
+    "name": "Kopi Not Black",
+    "category": "Kopi",
+    "price": 200000,
+    "stock": 0,
+    "featured": false,
+    "description": "Tampil beda, rasanya bikin penasaran!"
+  },
+  {
+    "id": "kopi-white",
+    "name": "Kopi White",
+    "category": "Kopi",
+    "price": 250000,
+    "stock": 10,
+    "featured": false,
+    "description": "Lembut rasanya, nyaman di setiap tegukan."
+  },
+  {
+    "id": "paket-dine-in",
+    "name": "Paket Dine In",
+    "category": "Bundling",
+    "price": 650000,
+    "stock": 12,
+    "featured": false,
+    "description": "Duduk santai, ngopi sampai lupa waktu."
+  },
+  {
+    "id": "paket-take-away",
+    "name": "Paket Take Away",
+    "category": "Bundling",
+    "price": 750000,
+    "stock": 5,
+    "featured": true,
+    "description": "Bawa pulang kopi, bawa juga bahagianya!"
+  }
+]
