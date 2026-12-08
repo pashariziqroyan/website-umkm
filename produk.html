@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Menu Kopi Paten Kulo - Coffee & Non Coffee</title>
+    <meta name="description" content="Daftar menu dan harga Kopi Paten Kulo, kedai kopi di Sragi, Pekalongan." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="brand" href="index.html">Kopi Paten Kulo</a>
+        <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">☰</button>
+        <ul id="menu-utama">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a aria-current="page" href="produk.html">Menu</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <a class="nav-follow" href="https://www.instagram.com/kopipatenkulo" target="_blank" rel="noopener">◎ Follow Kami</a>
+      </nav>
+    </header>
+
+    <main id="konten">
+      <section class="hero-page">
+        <div class="container">
+          <p class="eyebrow">Our Menu</p>
+          <h1>Menu Kopi Paten Kulo</h1>
+          <p>Dari kopi hingga non kopi, pilih favoritmu dan nikmati di kedai kami.</p>
+        </div>
+      </section>
+
+      <!-- Kartu menu: dibuat oleh js/menu.js dari data/menu.json -->
+      <section class="section" aria-labelledby="produk-dinamis-title">
+        <div class="container">
+          <h2 id="produk-dinamis-title">Koleksi Menu</h2>
+          <p id="produk-ringkasan" class="ringkasan">Memuat ringkasan menu…</p>
+          <p id="produk-unggulan" class="ringkasan">Memuat menu favorit…</p>
+
+          <div class="toolbar">
+            <div class="filter-bar" role="group" aria-label="Filter kategori menu">
+              <button type="button" class="filter-button is-active" data-filter="Semua" aria-pressed="true">Semua</button>
+              <button type="button" class="filter-button" data-filter="Coffee" aria-pressed="false">Coffee</button>
+              <button type="button" class="filter-button" data-filter="Non Coffee" aria-pressed="false">Non Coffee</button>
+            </div>
+          </div>
+
+          <p id="catalog-status" class="catalog-status" aria-live="polite">Memuat menu…</p>
+          <div id="produk-dinamis" class="product-grid"></div>
+          <noscript><p>Aktifkan JavaScript untuk melihat daftar menu.</p></noscript>
+        </div>
+      </section>
+
+      <!-- Tabel harga: tujuan tombol "Lihat Harga Lengkap" -->
+      <section class="section menu-section" id="daftar-harga" aria-labelledby="harga-title">
+        <div class="container">
+          <h2 id="harga-title">Daftar Harga Lengkap</h2>
+          <p class="catalog-status">Menu Coffee tersedia dengan biji Robusta atau Arabica. Menu Non Coffee hanya satu varian.</p>
+          <div class="table-scroll" role="region" aria-labelledby="harga-caption" tabindex="0">
+            <table class="tabel-harga">
+              <caption id="harga-caption">Harga menu Kopi Paten Kulo per ukuran gelas</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Menu</th>
+                  <th scope="col">Kategori</th>
+                  <th scope="col">Varian</th>
+                  <th scope="col">Regular</th>
+                  <th scope="col">Large</th>
+                </tr>
+              </thead>
+              <tbody id="tabel-harga-body">
+                <tr><td colspan="5">Memuat data harga…</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="index.html">Kopi Paten Kulo</a>
+        <ul class="footer-nav">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="produk.html">Menu</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2026 Kopi Paten Kulo. Data pada halaman ini bersifat dummy.</p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kontak, Kritik & Saran - Kopi Paten Kulo</title>
+    <meta name="description" content="Lokasi, jam buka, kritik & saran, dan pendaftaran member Kopi Paten Kulo di Sragi, Pekalongan." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&family=Playfair+Display:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten utama</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Navigasi utama">
+        <a class="brand" href="index.html">Kopi Paten Kulo</a>
+        <button class="nav-toggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu-utama">☰</button>
+        <ul id="menu-utama">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="produk.html">Menu</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+        </ul>
+        <a class="nav-follow" href="https://www.instagram.com/kopipatenkulo" target="_blank" rel="noopener">◎ Follow Kami</a>
+      </nav>
+    </header>
+
+    <main id="konten">
+      <section class="hero-page">
+        <div class="container">
+          <p class="eyebrow">Hubungi Kami</p>
+          <h1>Kontak, Kritik &amp; Saran</h1>
+          <p>Mampir ke kedai, sampaikan kritik dan saranmu, atau daftar jadi member Kopi Paten Kulo.</p>
+        </div>
+      </section>
+
+      <div class="container section">
+        <div class="kontak-grid">
+          <!-- Kolom kiri: informasi kedai -->
+          <div>
+            <section class="info-card" aria-labelledby="lokasi-title">
+              <h2 id="lokasi-title">Lokasi</h2>
+              <p>Jl. Raya Sragi, Pekalongan, Jawa Tengah</p>
+              <iframe
+                class="map-frame"
+                title="Peta lokasi Kopi Paten Kulo di Sragi, Pekalongan"
+                src="https://www.google.com/maps?q=Sragi,+Pekalongan&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <p class="mt-3 mb-0">
+                WhatsApp:
+                <a href="https://wa.me/6285641363739" target="_blank" rel="noopener">0856 4136 3739</a>
+              </p>
+            </section>
+
+            <section class="info-card" aria-labelledby="jam-title">
+              <h2 id="jam-title">Jam Operasional <span class="status-buka" data-status-buka></span></h2>
+              <div class="table-scroll" role="region" aria-labelledby="jam-caption" tabindex="0">
+                <table class="tabel-harga tabel-kecil">
+                  <caption id="jam-caption" class="sr-only">Jam buka Kopi Paten Kulo setiap hari</caption>
+                  <thead>
+                    <tr><th scope="col">Hari</th><th scope="col">Jam</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">Senin</th><td>06.00 - 23.00 WIB</td></tr>
+                    <tr><th scope="row">Selasa</th><td>06.00 - 23.00 WIB</td></tr>
+                    <tr><th scope="row">Rabu</th><td>06.00 - 23.00 WIB</td></tr>
+                    <tr><th scope="row">Kamis</th><td>06.00 - 23.00 WIB</td></tr>
+                    <tr><th scope="row">Jumat</th><td>06.00 - 23.00 WIB</td></tr>
+                    <tr><th scope="row">Sabtu</th><td>06.00 - 23.00 WIB</td></tr>
+                    <tr><th scope="row">Minggu</th><td>06.00 - 23.00 WIB</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <!-- Kolom kanan: kritik & saran -->
+          <section class="info-card" aria-labelledby="kritik-title">
+            <h2 id="kritik-title">Kritik &amp; Saran</h2>
+            <p class="catalog-status">
+              Tulis kritik atau saranmu, lalu lihat previewnya. Ini simulasi: tidak ada data yang dikirim ke server.
+            </p>
+
+            <form id="form-kritik" novalidate>
+              <div class="field">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" name="nama" autocomplete="name" minlength="4" maxlength="40" placeholder="Contoh: Pasha" required aria-describedby="nama-error" />
+                <p id="nama-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="Contoh: nama@email.com" required aria-describedby="email-error" />
+                <p id="email-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <fieldset aria-describedby="jenis-error">
+                <legend>Jenis pesan</legend>
+                <div class="opsi-grup">
+                  <label><input type="radio" name="jenis" value="Kritik" required /> Kritik</label>
+                  <label><input type="radio" name="jenis" value="Saran" required /> Saran</label>
+                </div>
+              </fieldset>
+              <p id="jenis-error" class="field-error" aria-live="polite"></p>
+
+              <div class="field">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" rows="4" minlength="10" maxlength="300" placeholder="Tuliskan pesan minimal 10 karakter." required aria-describedby="pesan-error"></textarea>
+                <p id="pesan-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="field-checkbox">
+                <input type="checkbox" id="persetujuan" name="persetujuan" required aria-describedby="persetujuan-error" />
+                <label for="persetujuan">Saya setuju data ini ditampilkan sebagai preview (simulasi).</label>
+              </div>
+              <p id="persetujuan-error" class="field-error" aria-live="polite"></p>
+
+              <div class="aksi-form">
+                <button type="submit">Buat Preview</button>
+                <button type="reset" class="tombol tombol-outline">Reset</button>
+                <button type="button" id="hapus-kritik" class="tombol tombol-outline">Hapus</button>
+              </div>
+              <p id="kritik-feedback" class="form-feedback" aria-live="polite"></p>
+            </form>
+
+            <div id="hasil-kritik" hidden>
+              <h3 id="judul-preview">Preview pesan</h3>
+              <pre id="preview-kritik"></pre>
+            </div>
+          </section>
+        </div>
+
+        <!-- Member -->
+        <section class="info-card member-card" aria-labelledby="member-title">
+          <h2 id="member-title">Jadi Member Kopi Paten Kulo</h2>
+          <p>Daftar dengan emailmu untuk mendapat info menu baru dan promo dari Kopi Paten Kulo. (Simulasi, tidak ada email yang dikirim.)</p>
+
+          <form id="form-member" novalidate>
+            <div class="member-fields">
+              <div class="field">
+                <label for="member-nama">Nama</label>
+                <input type="text" id="member-nama" name="nama" autocomplete="name" minlength="4" maxlength="40" placeholder="Nama kamu" required aria-describedby="member-nama-error" />
+                <p id="member-nama-error" class="field-error" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="member-email">Email</label>
+                <input type="email" id="member-email" name="email" autocomplete="email" placeholder="nama@email.com" required aria-describedby="member-email-error" />
+                <p id="member-email-error" class="field-error" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="aksi-form">
+              <button type="submit">Daftar Member</button>
+              <button type="button" id="batal-member" class="tombol tombol-outline" hidden>Batalkan Keanggotaan</button>
+            </div>
+          </form>
+          <p id="member-feedback" class="form-feedback" aria-live="polite"></p>
+          <p id="member-status" class="member-status" aria-live="polite"></p>
+        </section>
+
+        <!-- FAQ (Bootstrap accordion) -->
+        <section class="faq" aria-labelledby="faq-title">
+          <h2 id="faq-title">Pertanyaan yang Sering Ditanyakan</h2>
+          <div class="accordion" id="faq-akordeon">
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">Jam berapa Kopi Paten Kulo buka?</button>
+              </h3>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faq-akordeon">
+                <div class="accordion-body">Setiap hari pukul 06.00 - 23.00 WIB.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Apa bedanya kopi Robusta dan Arabica?</button>
+              </h3>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq-akordeon">
+                <div class="accordion-body">Robusta rasanya lebih pekat dan pahit, sedangkan Arabica lebih lembut dengan sedikit asam. Harga Arabica Rp2.000 lebih tinggi per gelas.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">Bagaimana cara memesan?</button>
+              </h3>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faq-akordeon">
+                <div class="accordion-body">Datang langsung ke kedai atau hubungi kami lewat WhatsApp di 0856 4136 3739.</div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">Apakah kritik &amp; saran langsung terkirim?</button>
+              </h3>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faq-akordeon">
+                <div class="accordion-body">Pada website ini form hanya menampilkan preview (simulasi). Untuk menyampaikan langsung, silakan hubungi WhatsApp kami.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand" href="index.html">Kopi Paten Kulo</a>
+        <ul class="footer-nav">
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="produk.html">Menu</a></li>
+          <li><a href="galeri.html">Galeri</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+        <p class="footer-copy">&copy; 2026 Kopi Paten Kulo. Data pada halaman ini bersifat dummy.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <script src="js/script.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/member.js"></script>
+  </body>
+</html>

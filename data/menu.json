@@ -1,0 +1,110 @@
+[
+  {
+    "id": "kopi-susu-gula-aren",
+    "name": "Kopi Susu Gula Aren",
+    "category": "Coffee",
+    "featured": true,
+    "image": "assets/images/Kopi-Susu-Gula-Aren.jpeg",
+    "prices": {
+      "robusta": { "regular": 13000, "large": 17000 },
+      "arabica": { "regular": 15000, "large": 19000 }
+    },
+    "description": "Perpaduan espresso pilihan, susu segar, dan manis legit gula aren."
+  },
+  {
+    "id": "kopi-susu-caramel",
+    "name": "Kopi Susu Caramel",
+    "category": "Coffee",
+    "featured": false,
+    "image": "assets/images/Kopi-Susu-Caramel.jpeg",
+    "prices": {
+      "robusta": { "regular": 15000, "large": 19000 },
+      "arabica": { "regular": 17000, "large": 21000 }
+    },
+    "description": "Kopi susu creamy dengan sirup karamel manis dan aroma hangat."
+  },
+  {
+    "id": "kopi-susu-pandan",
+    "name": "Kopi Susu Pandan",
+    "category": "Coffee",
+    "featured": false,
+    "image": "assets/images/Kopi-Susu-Pandan.jpeg",
+    "prices": {
+      "robusta": { "regular": 15000, "large": 19000 },
+      "arabica": { "regular": 17000, "large": 21000 }
+    },
+    "description": "Racikan kopi susu dengan ekstrak pandan harum yang khas."
+  },
+  {
+    "id": "kopi-susu-rum-regal",
+    "name": "Kopi Susu Rum Regal",
+    "category": "Coffee",
+    "featured": false,
+    "image": "assets/images/Kopi-Susu-Rum-Regal.jpeg",
+    "prices": {
+      "robusta": { "regular": 15000, "large": 19000 },
+      "arabica": { "regular": 17000, "large": 21000 }
+    },
+    "description": "Kopi susu beraroma rum non-alkohol dengan topping biskuit Marie Regal."
+  },
+  {
+    "id": "hot-kopi-susu",
+    "name": "Hot Kopi Susu",
+    "category": "Coffee",
+    "featured": false,
+    "image": "assets/images/Hot-Kopi-Susu.jpeg",
+    "prices": {
+      "robusta": { "regular": 11000, "large": 15000 },
+      "arabica": { "regular": 13000, "large": 17000 }
+    },
+    "description": "Sajian hangat kopi susu klasik dengan tekstur foam susu yang lembut."
+  },
+  {
+    "id": "americano-ice",
+    "name": "Americano (Ice)",
+    "category": "Coffee",
+    "featured": false,
+    "image": "assets/images/Americano-Ice.jpeg",
+    "prices": {
+      "robusta": { "regular": 9000, "large": 12000 },
+      "arabica": { "regular": 11000, "large": 14000 }
+    },
+    "description": "Shot espresso segar disajikan dingin di atas es batu tanpa gula."
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "category": "Non Coffee",
+    "featured": true,
+    "image": "assets/images/Matcha-Latte.jpeg",
+    "prices": { "regular": 13000, "large": 17000 },
+    "description": "Bubuk matcha autentik berpadu susu dingin yang creamy dan menyegarkan."
+  },
+  {
+    "id": "red-velvet-latte",
+    "name": "Red Velvet Latte",
+    "category": "Non Coffee",
+    "featured": false,
+    "image": "assets/images/Red-Velvet-Latte.jpeg",
+    "prices": { "regular": 13000, "large": 17000 },
+    "description": "Minuman susu red velvet dengan rasa manis lembut dan warna menggoda."
+  },
+  {
+    "id": "charcoal-latte",
+    "name": "Charcoal Latte",
+    "category": "Non Coffee",
+    "featured": false,
+    "image": "assets/images/Charcoal-Latte.jpeg",
+    "prices": { "regular": 13000, "large": 17000 },
+    "description": "Perpaduan susu segar dan charcoal dengan karakter creamy yang unik."
+  },
+  {
+    "id": "dark-choco",
+    "name": "Dark Choco",
+    "category": "Non Coffee",
+    "featured": false,
+    "image": "assets/images/Dark-Choco.jpeg",
+    "prices": { "regular": 13000, "large": 17000 },
+    "description": "Cokelat pekat premium dipadukan dengan susu dingin yang rich."
+  }
+]
